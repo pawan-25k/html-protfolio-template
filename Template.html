@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        .navbar-parent{
+            border:2px solid rgb(120, 11, 223);
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+        .nav-links{
+            display:flex;
+            gap:25px;
+        }
+        .logo h1{
+            font-size: 25px;
+            padding:20px;
+            text-shadow: 6px 6px 10px rgba(120, 11, 223, 0.5);
+        }
+        .nav-links li{
+            list-style: none;
+        }
+        .nav-links li a{
+            text-decoration: none;
+            font-size:10px;
+            letter-spacing: 2px;
+            border:2px solid rgb(120, 11, 223);
+            padding: 20px;
+        }
+        .nav-links li a:hover{
+           border-radius: 20px;
+        }
+        .auth {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+        .auth a{
+             border: 2px solid rgb(120, 11, 223);
+             padding:10px;
+             text-decoration: none;
+        }
+        .auth a:hover{
+            border-radius: 40px;
+        }
+        .home{
+            margin-top: 20px;
+            border:2px solid rgb(120, 11, 223);
+            height:100vh;
+            background-image: url('https://i.pinimg.com/originals/49/73/5b/49735b38c27ca67787e201a8f4b0fd6d.jpg');
+            background-size: cover;
+
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        #about,#service,#contact {
+            height: 100vh;
+            background-color: rgba(255, 255, 255, 0.8);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid rgb(120, 11, 223);
+            margin-top:20px;
+        }
+        #contact form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            background: #f7f2ff;
+            padding: 30px 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 16px rgba(120, 11, 223, 0.1);
+        }
+
+    </style>
+</head>
+<body>
+    <section>
+        <header>
+            <div class="navbar-parent">
+                <div class="logo">
+                    <h1>Code Saga</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#service">Service</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="auth">
+                    <a href="" class="login">Login</a>
+                    <a href="" class="signup">Sign Up</a>
+                </div>
+            </div>
+        </header>
+    </section>
+    <section class="home">
+        <h1>Welcome to Code Saga</h1>
+        <p>Your journey to mastering code begins here.</p>
+    </section>
+    <section id="about">
+         <h1 >About Content </h1>
+    </section>
+    </section>
+    <section id="service">
+        <h1 >Service Content</h1>
+    </section>
+    <section id="contact">
+        <form class="contact-form">
+            Email:
+            <input type="email" required><br />
+            Number:
+            <input type="number" required><br />
+            Message:
+            <textarea  id="txt" rows="5" cols="30" required></textarea><br />
+        </form>
+    </section>
+</body>
+</html>
